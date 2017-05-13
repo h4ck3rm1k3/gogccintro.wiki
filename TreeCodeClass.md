@@ -1,4 +1,4 @@
-* [[TreeCodeClass::tcc_binary]]
+* [[TreeCodeClass/tcc_binary]]
 * [[TreeCodeClass::tcc_comparison]]
 * [[TreeCodeClass::tcc_constant]]
 * [[TreeCodeClass::tcc_declaration]]
