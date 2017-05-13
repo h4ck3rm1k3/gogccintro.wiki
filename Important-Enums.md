@@ -10,3 +10,14 @@
 ```
 [.result[].id]| unique | .[] | "* [[TreeCode::" + . + "]]"
 ```
+
+# query 
+
+```
+g.V().Tag("enum").Out("name").Out("name").Has("strg","<ENUMNAME>")
+.Back("enum").Out("csts").Tag("csts") 
+.Back("csts")
+.FollowRecursive("chan")
+.Out("purp","purp").Out("strg","string")
+.All()
+```
